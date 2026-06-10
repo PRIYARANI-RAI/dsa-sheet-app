@@ -34,7 +34,7 @@ export default function AppLayout() {
       </main>
 
       <footer className="app-footer">
-        <p>&copy; 2024 Dashboard. All Rights Reserved.</p>
+        <p>&copy; All Rights Reserved.</p>
       </footer>
     </div>
   );
